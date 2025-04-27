@@ -1,1 +1,1 @@
-This repo contains a simple calculator for how to compute how much gas is saved by driving an EV rather than a comparable ICE vehicle. The calculator can be used at 
+This repo contains a simple calculator for how to compute how much gas is saved by driving an EV rather than a comparable ICE vehicle. The calculator can be used at https://tricklecharge.blogspot.com/2025/03/customizable-fuel-savings-calculator.html
